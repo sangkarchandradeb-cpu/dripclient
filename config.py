@@ -1,0 +1,6 @@
+import os
+
+BOT_TOKEN = os.environ.get("8272807900:AAE3w9els_7cXGUrGdIAstdbmmWgPqTwVcg")
+ADMIN_IDS = [8579216470]
+BOT_NAME = "DRIPGEN PRO 2026"
+CURRENCY = "$"
